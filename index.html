@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>White Oak Auto Repair LLC | Honest Auto Repair in Rural Valley, PA</title>
+    <meta name="description" content="White Oak Auto Repair LLC - Family-owned auto repair shop in Rural Valley, PA. Honest service, transparent pricing, and same-day repairs. Call (724) 783-5006">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoRepair",
+      "name": "White Oak Auto Repair LLC",
+      "image": "https://whiteoakautorepair.com/logo.png",
+      "@id": "",
+      "url": "https://whiteoakautorepair.com",
+      "telephone": "(724) 783-5006",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "448 White Oak Rd",
+        "addressLocality": "Rural Valley",
+        "addressRegion": "PA",
+        "postalCode": "16249",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.8656, 
+        "longitude": -79.3514
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+          "opens": "08:00",
+          "closes": "17:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Friday",
+          "opens": "09:00",
+          "closes": "15:00"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.7",
+        "reviewCount": "25"
+      }
+    }
+    </script>
+
+    <style>
+        /* --- CSS VARIABLES & CORE STYLES --- */
+        :root {
+            --primary: #1a3a52; /* Dark Blue */
+            --accent: #ff9500;  /* Orange/Gold */
+            --white: #ffffff;
+            --light-gray: #f5f5f5;
+            --dark-gray: #333333;
+            --text-muted: #666666;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--dark-gray);
+            background-color: var(--white);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        h1, h2, h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: 5px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: #e68600;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            border: 2px solid var(--white);
+            color: var(--white);
+            background: transparent;
+        }
+
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--primary);
+        }
+
+        /* --- HEADER & NAVIGATION --- */
+        header {
+            background-color: var(--primary);
+            color: var(--white);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-top {
+            background: rgba(0,0,0,0.2);
+            padding: 5px 0;
+            font-size: 0.8rem;
+            text-align: right;
+        }
+
+        .nav-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 900;
+            letter-spacing: -1px;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .phone-nav {
+            background: var(--accent);
+            padding: 8px 15px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        /* Hamburger Menu */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: var(--white);
+        }
+
+        /* --- HERO SECTION --- */
+        #hero {
+            height: 100vh;
+            min-height: 600px;
+            background: linear-gradient(rgba(26, 58, 82, 0.8), rgba(26, 58, 82, 0.8)), 
+                        url('https://images.unsplash.com/photo-1486006396193-47106688f3c8?q=80&w=2000&auto=format&fit=crop') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            padding-top: 80px;
+        }
+
+        .hero-content h1 {
+            color: var(--white);
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero-content p {
+            font-size: 1.4rem;
+            margin-bottom: 30px;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 50px;
+        }
+
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            font-weight: bold;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .badge span { color: var(--accent); }
+
+        /* --- SERVICES SECTION --- */
+        #services {
+            padding: 100px 0;
+            background: var(--light-gray);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .service-card h3 {
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .service-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+        }
+
+        .service-list li:before {
+            content: '✓';
+            color: var(--accent);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* --- WHY CHOOSE US --- */
+        #why-us {
+            padding: 100px 0;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .why-box {
+            padding: 40px;
+            border: 1px solid #eee;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+
+        .why-box:hover {
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .why-box h3 {
+            margin-top: 15px;
+        }
+
+        .icon-circle {
+            width: 60px;
+            height: 60px;
+            background: var(--primary);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        /* --- REVIEWS --- */
+        #reviews {
+            background: #fdfdfd;
+            padding: 100px 0;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .review-card {
+            background: var(--white);
+            padding: 30px;
+            border-left: 5px solid var(--accent);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .stars { color: var(--accent); margin-bottom: 10px; }
+
+        /* --- ABOUT --- */
+        #about {
+            padding: 100px 0;
+        }
+
+        .about-flex {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-text { flex: 1; }
+        .about-img { flex: 1; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+
+        /* --- CONTACT & FOOTER --- */
+        #contact {
+            background: var(--primary);
+            color: var(--white);
+            padding: 80px 0;
+        }
+
+        #contact h2 { color: var(--white); }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .map-wrapper {
+            height: 400px;
+            background: #ddd;
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #111;
+            color: #999;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        /* --- MOBILE RESPONSIVENESS --- */
+        @media (max-width: 992px) {
+            .services-grid, .reviews-grid, .contact-grid { grid-template-columns: repeat(2, 1fr); }
+            .about-flex { flex-direction: column; }
+            .hero-content h1 { font-size: 2.5rem; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--primary);
+                padding: 20px;
+                text-align: center;
+            }
+            .nav-links.active { display: flex; }
+            .hamburger { display: flex; }
+            .services-grid, .why-grid, .reviews-grid, .contact-grid { grid-template-columns: 1fr; }
+            .hero-content h1 { font-size: 2rem; }
+            .hero-btns { flex-direction: column; padding: 0 40px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="header">
+        <div class="header-top">
+            <div class="container">
+                HOURS: Mon-Thu 8-5, Fri 9-3, Sat-Sun Closed
+            </div>
+        </div>
+        <div class="container">
+            <nav class="nav-wrapper">
+                <a href="#" class="logo">WHITE OAK <span>AUTO</span></a>
+                
+                <ul class="nav-links" id="nav-menu">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="tel:7247835006" class="phone-nav">(724) 783-5006</a></li>
+                </ul>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Honest Auto Repair You Can Trust</h1>
+                <p>Family-Owned • Transparent Pricing • Same-Day Service Available</p>
+                <div class="hero-btns">
+                    <a href="tel:7247835006" class="btn btn-primary">CALL NOW: (724) 783-5006</a>
+                    <a href="#services" class="btn btn-secondary">VIEW OUR SERVICES</a>
+                </div>
+                <div class="trust-badges">
+                    <div class="badge"><span>⭐</span> 4.7 Stars on Google</div>
+                    <div class="badge"><span>🏆</span> Family Owned</div>
+                    <div class="badge"><span>⚡</span> Same-Day Repair</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Auto Repair Services</h2>
+                <p>From routine maintenance to major repairs, we handle it all with precision.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Maintenance</h3>
+                    <ul class="service-list">
+                        <li>Oil Changes & Fluids</li>
+                        <li>Tire Services & Rotation</li>
+                        <li>Brake Inspection & Service</li>
+                        <li>State Inspections</li>
+                        <li>Battery Testing</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <h3>Repairs</h3>
+                    <ul class="service-list">
+                        <li>Engine Diagnostics</li>
+                        <li>Transmission Service</li>
+                        <li>Electrical System Repair</li>
+                        <li>Exhaust System Repair</li>
+                        <li>Heating & AC Service</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <h3>Specialty</h3>
+                    <ul class="service-list">
+                        <li>Check Engine Light</li>
+                        <li>Suspension & Steering</li>
+                        <li>ATV & Small Engine Repair</li>
+                        <li>Pre-Purchase Inspections</li>
+                        <li>Preventative Maintenance</li>
+                    </ul>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="tel:7247835006" class="btn btn-primary">CALL TO DISCUSS YOUR NEEDS</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us">
+        <div class="container">
+            <h2 style="text-align:center; margin-bottom:50px;">Why Choose White Oak Auto Repair?</h2>
+            <div class="why-grid">
+                <div class="why-box">
+                    <div class="icon-circle">🤝</div>
+                    <h3>Honest & Transparent</h3>
+                    <p>No hidden fees or unnecessary upselling. We provide straightforward service you can trust.</p>
+                </div>
+                <div class="why-box">
+                    <div class="icon-circle">⏱️</div>
+                    <h3>Fast Service</h3>
+                    <p>We value your time. We offer quick turnaround times and same-day service when possible.</p>
+                </div>
+                <div class="why-box">
+                    <div class="icon-circle">🔧</div>
+                    <h3>Experienced Team</h3>
+                    <p>Owners Harry and Randy bring years of professional experience to every single vehicle.</p>
+                </div>
+                <div class="why-box">
+                    <div class="icon-circle">💰</div>
+                    <h3>Fair Pricing</h3>
+                    <p>Get dealership-quality work at fair, local prices. We consistently beat competitor pricing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews">
+        <div class="container">
+            <h2 style="text-align:center; margin-bottom:50px;">What Our Customers Say</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Left with my vehicle in BETTER condition! Highly recommend!!"</p>
+                    <small>— Google Reviewer, 2025</small>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Harry and Randy are the absolute best! 10000% completely happy."</p>
+                    <small>— Google Reviewer, 2025</small>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Got it fixed same day. I'll be going back for all of my services."</p>
+                    <small>— Google Reviewer, 2024</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <div class="about-flex">
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1517524008436-bbdb53c54436?q=80&w=1000&auto=format&fit=crop" alt="Auto shop interior">
+                </div>
+                <div class="about-text">
+                    <h2>Family-Owned Auto Repair Since [Year]</h2>
+                    <p>Owned and operated by Harry and Randy, White Oak Auto Repair LLC is dedicated to serving Rural Valley and Armstrong County.</p>
+                    <p>We treat every car like it's our own. Whether it's a routine oil change or a major engine overhaul, our goal is to get you back on the road safely and affordably.</p>
+                    <a href="tel:7247835006" class="btn btn-primary" style="margin-top:20px;">Contact Harry & Randy Today</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 style="text-align:center; margin-bottom:50px;">Visit Us or Give Us a Call</h2>
+            <div class="contact-grid">
+                <div>
+                    <h3>Contact Info</h3>
+                    <p>📞 Phone: (724) 783-5006</p>
+                    <p>📍 448 White Oak Rd, Rural Valley, PA 16249</p>
+                </div>
+                <div>
+                    <h3>Business Hours</h3>
+                    <p>Mon - Thu: 8:00 AM - 5:00 PM</p>
+                    <p>Fri: 9:00 AM - 3:00 PM</p>
+                    <p>Sat - Sun: Closed</p>
+                </div>
+                <div>
+                    <h3>Service Area</h3>
+                    <p>Rural Valley, Kittanning, Ford City, Adrian, Dayton, and all of Armstrong County.</p>
+                </div>
+            </div>
+            
+            <div class="map-wrapper">
+                <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: #333; font-weight: bold; background: #f0f0f0;">
+                    [GOOGLE MAPS: 448 White Oak Rd, Rural Valley, PA]
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 White Oak Auto Repair LLC. All rights reserved.</p>
+            <p>448 White Oak Rd, Rural Valley, PA 16249 | (724) 783-5006</p>
+        </div>
+    </footer>
+
+    <script>
+        // Sticky Header & Scroll Logic
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.style.padding = "5px 0";
+            } else {
+                header.style.padding = "10px 0";
+            }
+        });
+
+        // Hamburger Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Close menu when a link is clicked
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
